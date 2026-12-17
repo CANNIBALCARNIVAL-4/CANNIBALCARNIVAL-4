@@ -14,6 +14,8 @@ im an agender (<img width="40" height="30" alt="pride-pride-flag" src="https://g
 
 
  i'm a fourthree believer, i don't like any other algebralien ship!!
+
+ i live for mennouncerx (mephonex x announcer oot)
  
 
 𓍯⊹₊⟡⋆𓍯⊹₊⟡⋆𓍯⊹₊⟡⋆𓍯⊹₊⟡⋆𓍯⊹₊⟡⋆𓍯⊹₊⟡⋆𓍯⊹₊⟡⋆𓍯⊹₊⟡⋆𓍯⊹₊⟡⋆𓍯⊹₊⟡⋆𓍯⊹₊⟡⋆𓍯⊹₊⟡⋆𓍯⊹₊⟡⋆𓍯⊹₊⟡⋆𓍯⊹₊⟡⋆𓍯⊹₊⟡⋆
@@ -25,7 +27,6 @@ ifyouintanyway,i'llprobablyjustbemean/coldtoyou
 
 i only have 2 friends (ithink), of which both i dont talk to very often; nemo (aka unc/fish) and arpeno (aka scavvo)
 
-and of course, i have my husband (rory) too, he's the ONLY ONE who has even TRIED to help me get some of my reason back when i have psycho outbursts!! (TARGETED TOWARDS VARIOUS INDIVIDUALS)
 
 # DO NOT THE FORK
 
