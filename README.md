@@ -8,7 +8,7 @@ hi guys
 
 my name is cannibal(carnival) or as the bakery locals call me, fork.
 im an agender (<img width="40" height="30" alt="pride-pride-flag" src="https://github.com/user-attachments/assets/c6d2249f-512f-4ae3-8c84-f2b2cbb3892c" />)
- chilean(<img width="20" height="20" alt="cl" src="https://github.com/user-attachments/assets/9d0ab301-1c42-45ee-b3dc-49f85ff9b75b" /> ) thing, i love bfdi, rainworld, and the isle, but i rarely int with these fandoms (or any fndm in general)
+ chilean(<img width="20" height="20" alt="cl" src="https://github.com/user-attachments/assets/9d0ab301-1c42-45ee-b3dc-49f85ff9b75b" /> ) thing, i love bfdi and rainworld but i rarely int with these fandoms (or any fndm in general)
 
  diagnosed with psychosis and autism. (i'm not taking my pills btw lmfao)
 
@@ -37,7 +37,7 @@ i get very jealous very easily and i become unstable when i feel ignored/replace
 # ficts
   
 im a four (from bfb) fictkin mostly---> <img width="100" height="50" alt="fortune-cookie-four-bfb" src="https://github.com/user-attachments/assets/a5fd4562-0b70-42bb-b9a1-7c8b9304b2eb" />
-but i also kin one (from Tpot👀👀👀)
+but i also kin one (from Tpot👀👀👀) and i really like mephoneX, he's so cute aww
 
 
 # hdjsvwugdjshd
