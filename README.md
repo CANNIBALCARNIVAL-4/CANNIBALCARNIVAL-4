@@ -27,6 +27,8 @@ ifyouintanyway,i'llprobablyjustbemean/coldtoyou
 
 i only have 2 friends (ithink), of which both i dont talk to very often; nemo (aka unc/fish) and arpeno (aka scavvo)
 
+i love my husband.
+
 
 # DO NOT THE FORK
 
